@@ -3,14 +3,12 @@
   <img width="100%" src="./assets/night-shift.gif" alt="Ronit Mehta — a cat watches the last train cross a moonlit city. Open source, machine learning and robotics.">
 </picture>
 
-I’m **Ronit**. I work on Linux printing and robot sensors in C and C++, and I build machine learning tools in Python.
+### <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/shell.png"><img src="./assets/shell.gif" width="28" alt="" align="absmiddle"></picture> Open source
 
-### <img src="./assets/shell.gif" alt="" width="26" align="absmiddle"> Open source
+<img src="./assets/sensor.png" width="24" align="absmiddle" alt=""> &nbsp; **[ros2_control](https://github.com/ros-controls/ros2_control/pull/3908)** &nbsp; I changed unread sensor fields to report `NaN` so a missing reading can't pass for zero.
 
-A few of my favorite bugs started with an ordinary question.
+<img src="./assets/pages.png" width="24" align="absmiddle" alt=""> &nbsp; **[libppd](https://github.com/OpenPrinting/libppd/pull/152)** &nbsp; I wrote a test that catches a two-up print layout applied twice. It runs without a printer.
 
-- **[ros2_control](https://github.com/ros-controls/ros2_control/pull/3908)** · Did the sensor read zero, or has it never sent a reading?
-- **[OpenPrinting](https://github.com/OpenPrinting/libppd/pull/152)** · Why did eight pages printed two per sheet come out on just two sheets?
-- **[system-config-printer](https://github.com/OpenPrinting/system-config-printer/pull/500)** · Why did a successful print job end with “Printer error”?
+<img src="./assets/status.png" width="24" align="absmiddle" alt=""> &nbsp; **[system-config-printer](https://github.com/OpenPrinting/system-config-printer/pull/500)** &nbsp; I fixed a “Printer error” that appeared while a job was finishing normally.
 
-[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARonitMehta08&type=pullrequests)
+[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARonitMehta08&type=pullrequests) &nbsp; · &nbsp; [How the skyline animates](./skyline.py)
