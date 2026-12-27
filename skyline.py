@@ -683,7 +683,7 @@ def render(fr):
             rect(x - 1, y, 3, 1, "ff639f")
             at(x, y, "ffc2ef")
     # Prompt types and erases without moving the headline.
-    word = ["OPEN SOURCE", "MACHINE LEARNING", "ROBOTICS"][fr // 60]
+    word = ["EMBEDDED SYSTEMS", "EDGE AI", "MACHINE LEARNING"][fr // 60]
     a = fr % 60
     n = round(len(word) * min(ease(min(a / 17, 1)), 1 - ease(max(0, (a - 49) / 11))))
     for o, c in [(1, "382172"), (0, "f4f5ff")]:
