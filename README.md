@@ -1,16 +1,16 @@
-<img src="./assets/plotter.webp" width="100%" alt="Ronit Mehta — a robotic pen draws the contours of the Himalayas at sunset">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-shift.png">
+  <img width="100%" src="./assets/night-shift.gif" alt="Ronit Mehta — a cat watches the last train cross a moonlit city. Open source, machine learning and robotics.">
+</picture>
 
-I write **C and C++** for printers and robots. In **Python**, I build tools that help people trace a decision back to the rule or data behind it.
+I’m **Ronit**. I work on Linux printing and robot sensors in C and C++, and I build machine learning tools in Python.
 
-### Merged contributions
+### <img src="./assets/shell.gif" alt="" width="26" align="absmiddle"> Open source
 
-<p align="center">
-  <a href="https://github.com/ros-controls/ros2_control/pull/3908"><img src="./assets/ros2-control.svg" width="408" alt="ros2_control #3908 · I changed unread IMU and pose fields to report NaN until the first real reading."></a>
-  <a href="https://github.com/OpenPrinting/libppd/pull/152"><img src="./assets/openprinting.svg" width="408" alt="OpenPrinting libppd #152 · I wrote a test that catches a two-up layout applied twice, without a physical printer."></a>
-</p>
+A few of my favorite bugs started with an ordinary question.
 
-### Inside my projects
+- **[ros2_control](https://github.com/ros-controls/ros2_control/pull/3908)** · Did the sensor read zero, or has it never sent a reading?
+- **[OpenPrinting](https://github.com/OpenPrinting/libppd/pull/152)** · Why did eight pages printed two per sheet come out on just two sheets?
+- **[system-config-printer](https://github.com/OpenPrinting/system-config-printer/pull/500)** · Why did a successful print job end with “Printer error”?
 
-**[Care Copilot](https://github.com/RonitMehta08/CAPSTONE-PROJECT/blob/main/docs/agent_report.md)** · Follow a late delivery through a simulated support chat. A model estimates refund risk, while the handbook sets the credit.
-
-**[HaqSetu](https://github.com/RonitMehta08/HaqSetu/blob/main/docs/architecture.svg)** · See how the app matches people with Indian benefit schemes and flags the questions it still needs to ask.
+[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ARonitMehta08&type=pullrequests)
